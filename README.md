@@ -1,6 +1,6 @@
 # 🌡️ Lightweight & Personalized AI-Based Climate Control System in Cars
 
-> Master's Thesis — BTU Cottbus-Senftenberg | Artificial Intelligence | April 2025
+> Master's Thesis — BMW Group | BTU Cottbus-Senftenberg | Artificial Intelligence | April 2025
 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://python.org)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-TFLite-orange.svg)](https://tensorflow.org)
